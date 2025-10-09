@@ -1,1 +1,13 @@
+com/vinsguru/user/repository/PortfolioItemRepository.class
+com/vinsguru/user/exceptions/UnknownUserException.class
+com/vinsguru/user/enitity/PortfolioItem.class
 com/vinsguru/user/UserServiceApplication.class
+com/vinsguru/user/service/handler/StockTradeRequestHandler.class
+com/vinsguru/user/repository/UserRepository.class
+com/vinsguru/user/exceptions/UnknownTickerException.class
+com/vinsguru/user/util/EntityMesssageMapper.class
+com/vinsguru/user/service/handler/UserInformationRequestHandler.class
+com/vinsguru/user/service/UserService.class
+com/vinsguru/user/enitity/User.class
+com/vinsguru/user/exceptions/InsufficientSharesException.class
+com/vinsguru/user/exceptions/InsufficiantBalanceException.class

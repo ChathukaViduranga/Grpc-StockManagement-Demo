@@ -23,7 +23,7 @@ public class UserService extends UserServiceGrpc.UserServiceImplBase {
               : this.tradeRequestHandler.buyStock(request);
 
       responseObserver.onNext(response);
-      responseObserver.onCompleted();  
+      responseObserver.onCompleted();
     }
 
     @Override
