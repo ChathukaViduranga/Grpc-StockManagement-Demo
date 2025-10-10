@@ -2,10 +2,10 @@ package com.vinsguru.user.enitity;
 
 
 import com.vinsguru.common.Ticker;
-import jakarta.persistence.Column;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
+@Entity
+@Table(name = "portfolio_item")
 public class PortfolioItem {
 
     @Id

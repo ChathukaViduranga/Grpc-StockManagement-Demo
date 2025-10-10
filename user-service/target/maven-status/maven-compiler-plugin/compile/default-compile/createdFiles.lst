@@ -7,7 +7,9 @@ com/vinsguru/user/repository/UserRepository.class
 com/vinsguru/user/exceptions/UnknownTickerException.class
 com/vinsguru/user/util/EntityMesssageMapper.class
 com/vinsguru/user/service/handler/UserInformationRequestHandler.class
+com/vinsguru/user/config/ServerConfiguration.class
 com/vinsguru/user/service/UserService.class
 com/vinsguru/user/enitity/User.class
 com/vinsguru/user/exceptions/InsufficientSharesException.class
 com/vinsguru/user/exceptions/InsufficiantBalanceException.class
+com/vinsguru/user/service/advice/ServiceExceptionHandler.class

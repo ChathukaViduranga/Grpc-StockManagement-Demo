@@ -1,4 +1,5 @@
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/UserServiceApplication.java
+/Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/config/ServerConfiguration.java
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/enitity/PortfolioItem.java
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/enitity/User.java
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/exceptions/InsufficiantBalanceException.java
@@ -8,6 +9,7 @@
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/repository/PortfolioItemRepository.java
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/repository/UserRepository.java
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/service/UserService.java
+/Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/service/advice/ServiceExceptionHandler.java
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/service/handler/StockTradeRequestHandler.java
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/service/handler/UserInformationRequestHandler.java
 /Users/chathuka/Desktop/Grpc-StockManagement-Demo/user-service/src/main/java/com/vinsguru/user/util/EntityMesssageMapper.java
